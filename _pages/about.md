@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Kaiwen Zhou｜周凯文"
+title: "Kaiwen Zhou"
 author_profile: true
 redirect_from: 
   - /about/
